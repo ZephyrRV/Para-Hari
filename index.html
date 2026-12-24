@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Para Hari</title>
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Nunito:wght@400;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<div id="intro">
+  <div class="escena">
+    <div class="acto1">
+      <svg viewBox="0 0 100 110" aria-hidden="true"><path d="M25 92Q0 90 8 62" fill="none" stroke="#173a66" stroke-width="10" stroke-linecap="round"/><g transform="translate(0)" fill="#173a66"><ellipse cx="50" cy="78" rx="30" ry="26"/><circle cx="50" cy="42" r="23"/><path d="M29 34L32 8L48 22ZM71 34L68 8L52 22Z"/><g fill="#fff"><circle cx="42" cy="41" r="4"/><circle cx="58" cy="41" r="4"/></g></g></svg>
+      <span class="t">Te quiero, Hari</span>
+    </div>
+    <div class="acto2">
+      <span class="t">Gracias por todo niña</span>
+      <svg viewBox="0 0 200 120" aria-hidden="true"><path d="M55 95Q100 125 100 70" fill="none" stroke="#173a66" stroke-width="10" stroke-linecap="round"/><path d="M145 95Q100 125 100 70" fill="none" stroke="#5b8fd0" stroke-width="10" stroke-linecap="round"/><g transform="translate(15)" fill="#173a66"><ellipse cx="50" cy="78" rx="30" ry="26"/><circle cx="50" cy="42" r="23"/><path d="M29 34L32 8L48 22ZM71 34L68 8L52 22Z"/><g fill="#fff"><circle cx="42" cy="41" r="4"/><circle cx="58" cy="41" r="4"/></g></g><g transform="translate(85)" fill="#5b8fd0"><ellipse cx="50" cy="78" rx="30" ry="26"/><circle cx="50" cy="42" r="23"/><path d="M29 34L32 8L48 22ZM71 34L68 8L52 22Z"/><g fill="#fff"><circle cx="42" cy="41" r="4"/><circle cx="58" cy="41" r="4"/></g></g><text x="100" y="40" text-anchor="middle" font-size="26" fill="#2563a8">❄</text></svg>
+      <div class="botones"><button id="entrar">Entrar</button><button id="repetir">Ver otra vez</button></div>
+    </div>
+  </div>
+</div>
+<canvas id="universo" aria-hidden="true"></canvas>
+
+<nav><strong>Tú y yo ❄</strong><span><a href="#historia">Historia</a><a href="#momentos">Momentos</a><a href="#juegos">Juegos</a></span></nav>
+
+<header id="portada">
+  <h1 class="t">Feliz Navidad Hari</h1>
+  <p class="t">Contigo cualquier día es el mejor.</p>
+  <a class="boton" href="#historia">Continua con tu regalo</a>
+</header>
+
+<section id="historia">
+  <div class="momento">
+    <div class="foto"><img src="img/IMG1.png" alt=""></div>
+    <div><h2 class="t">Cuando te conocí...</h2><p class="t">La verdad fue un momento demasiado random porque ni tu ni yo sabíamos como iba a empezar toda está amistad que tendríamos juntos y sin mas pues esta es nuestra segunda navidad juntos y más que nada queria prepararte este detalle porque de verdad eres alguien demasiado importante en mi vida que simplemente deseo con todo mi corazón que nuestra amistad perdure demasiado. </p></div>
+  </div>
+  <div class="momento">
+    <div class="foto"><img src="img/IMG2.png" alt=""></div>
+    <div><h2 class="t">Te agradezco por...</h2><p class="t">Todos estos momentos que hemos compartido en este tiempo y simplemente deseo que este año lleguen oportunidades que tal vez no pudiste cumplir, que sabes que estare en todo momento junto a ti para apoyarte y aconsejarte en cada situación que tu me pidas. Yo estare para ti en cualquier momento.</p></div>
+  </div>
+  <div class="momento">
+    <div class="foto"><img src="img/IMG3.png" alt=""></div>
+    <div><h2 class="t">Lo que valoro de ti...</h2><p class="t">Es que en cada momento donde me siento mal o simplemente quiero la compañia de alguien, eres la primera que aparece sin pensarlo. Que si queremos compartir más momentos juntos estas ahí en todo momento y eso es lo que valoro de ti porque estas sin importar las circunstancias.</p></div>
+  </div>
+  <div class="momento">
+    <div class="foto"><img src="img/IMG4.png" alt=""></div>
+    <div><h2 class="t">Hoy y siempre...</h2><p class="t">Quiero que sepas que me tienes a tu lado en todo momento, no dudes de eso porque simplemente eres la chica que más aprecio y le tengo demasiado cariño. Te agradezco todo lo que haces por mí, que quiero que me permitas seguir siendo tu mejor amigo por mucho mas tiempo.</p></div>
+  </div>
+</section>
+
+<section id="momentos">
+  <h2 class="t">Pequeños detalles del corazón</h2>
+  <div class="tarjetas">
+    <input type="radio" name="s" id="c1" checked><label for="c1" class="card" id="f1"><div><h3 class="t">Primera mini carta</h3><p class="t">Un refugio en medio del ruido.</p> <a class="boton" href="#carta1" target="_blank">Abrir carta</a></div></label>
+    <input type="radio" name="s" id="c2"><label for="c2" class="card" id="f2"><div><h3 class="t">Segunda mini carta</h3><p class="t">Sincronizados, pero a destiempo.</p> <a class="boton" href="#carta2" target="_blank">Abrir carta</a></div></label>
+    <input type="radio" name="s" id="c3"><label for="c3" class="card" id="f3"><div><h3 class="t">Tercera mini carta</h3><p class="t">Gracias por entender también mis silencios.</p> <a class="boton" href="#carta3" target="_blank">Abrir carta</a></div></label>
+    <input type="radio" name="s" id="c4"><label for="c4" class="card" id="f4"><div><h3 class="t">Cuarta mini carta</h3><p class="t">Mismo cariño, a cualquier distancia</p> <a class="boton" href="#carta4" target="_blank">Abrir carta</a></div></label>
+  </div>
+</section>
+
+<article class="pagina clara" id="carta1">
+  <nav><strong>Tú y yo ❄</strong><span><a href="#momentos">Volver</a></span></nav>
+  <div class="heroe">
+    <div class="foto">♥</div>
+    <h2 class="t">Mi refugio</h2>
+    <p class="t">Donde puedo estar sin ser juzgado.</p>
+  </div>
+  <div class="fila">
+    <div><h2 class="t">Cuando...</h2><p class="t">todo se acelera y cansa, hablar contigo sigue siendo mi refugio en medio del ruido.</p><p class="t">Gracias por ser mi refugio seguro,</p></div>
+  </div>
+  <div class="dos editorial"><div><h3>TÚ</h3><p>Mi lugar seguro.</p></div><div><h3>YO</h3><p>Quien se alegra de tenerte.</p></div></div>
+</article>
+<article class="pagina oscura" id="carta2">
+  <nav><strong>Tú y yo ❄</strong><span><a href="#momentos">Volver</a></span></nav>
+  <div class="heroe">
+    <div class="marco"><div class="foto">♥</div><span class="globo arriba">ME</span><span class="globo abajo">YOU</span></div>
+    <h2 class="t">Mi conexión</h2>
+    <p class="t">Misma neurona, distinto horario.</p>
+  </div>
+  <div class="fila">
+    <div><h2 class="t">Aunque...</h2><p class="t">vivamos en ritmos distintos y nunca coicidamos del todo en el reloj, seguimos compartiendo la misma neurona. Gracias por entenderme sin explicaciones.</p><p class="t">Con cariño, tu nuv favorito.</p></div>
+  </div>
+</article>
+<article class="pagina clara" id="carta3">
+  <nav><strong>Tú y yo ❄</strong><span><a href="#momentos">Volver</a></span></nav>
+  <div class="heroe">
+    <div class="foto"></div>
+    <h2 class="t">Mi ruido en ese silencio</h2>
+    <p class="t">Contigo no hace falta llenar el silencio; basta con estar.</p>
+  </div>
+  <div class="fila">
+    <div><h2 class="t">No siempre...</h2><p class="t">sé explicar lo que me pasa ni encuentro las palabras correctas, pero agradezco muchísimo que te quedes de todos modos. Gracias por estar incluso cuando no sé que decir.</p><p class="t">Te quiero mucho niña.</p></div>
+  </div>
+  <div class="dos editorial"><div><h3>TÚ</h3><p>Mi ruido favorito.</p></div><div><h3>YO</h3><p>Quien te escucha siempre.</p></div></div>
+</article>
+<article class="pagina oscura" id="carta4">
+  <nav><strong>Tú y yo ❄</strong><span><a href="#momentos">Volver</a></span></nav>
+  <div class="heroe">
+    <div class="marco"><div class="foto"></div><span class="globo arriba">ME</span><span class="globo abajo">YOU</span></div>
+    <h2 class="t">Todo el cariño</h2>
+    <p class="t">La distancia solo cambia el mapa, no el lugar que ocupas en mi corazón.</p>
+  </div>
+  <div class="fila">
+    <div><h2 class="t">Aunque...</h2><p class="t">la vida nos lleve por caminos distintos o pasemos tiempo sin hablar, sé que lo nuestro sigue intacto. No importa el tiempo ni los kilómetros, siempre voy a estar aquí para ti.</p><p class="t">Feliz Navidad Hari.</p></div>
+  </div>
+</article>
+<section id="juegos">
+<h2 class="t">Juega conmigo</h2>
+<div class="juego"><h3 class="t">Piedra, papel o tijera</h3><p class="t">Gana 3 veces.</p><div id="j1" class="tablero"></div><p class="aviso" id="a1"></p><p class="premio t" id="p1" hidden>Ganaste, así como mi confianza, corazón y cariño. 💙</p></div>
+<div class="juego"><h3 class="t">Sigue los copos</h3><p class="t">Repite la secuencia hasta llegar a 4.</p><div id="j2" class="tablero"></div><p class="aviso" id="a2"></p><p class="premio t" id="p2" hidden>Qué buena memoria. Yo tampoco olvido lo que haces por mí. 💙</p></div>
+<div class="juego"><h3 class="t">Adivina el número</h3><p class="t">Estoy pensando en uno del 1 al 20.</p><div id="j3" class="tablero"></div><p class="aviso" id="a3"></p><p class="premio t" id="p3" hidden>Acertaste. Como siempre adivinas cuando necesito compañía. 💙</p></div>
+</section>
+<footer><h2 class="t">Gracias por todo Hari, te quiero demasiado y nuevamente Feliz Navidad.</h2></footer>
+
+<audio id="musica" src="for-you.mp3" controls loop></audio>
+<button id="sonido" style="position:fixed;left:12px;bottom:12px;z-index:9">♫</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
